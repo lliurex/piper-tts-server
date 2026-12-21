@@ -75,12 +75,30 @@
       }
     },
     {
+      "name": "piper-tts-voices-ro",
+      "custom_icon": "piper-tts-voices.png",
+      "custom_name": {
+        "en": "Romanian voice (ro_RO-mihai-medium)",
+        "es": "Voz rumana (ro_RO-mihai-medium)",
+        "ca@valencia": "Veu romanesa (ro_RO-mihai-medium)"
+      }
+    },
+    {
       "name": "piper-tts-voices-ru",
       "custom_icon": "piper-tts-voices.png",
       "custom_name": {
         "en": "Russian voice (ru_RU-denis-medium)",
         "es": "Voz rusa (ru_RU-denis-medium)",
         "ca@valencia": "Veu russa (ru_RU-denis-medium)"
+      }
+    },
+    {
+      "name": "piper-tts-voices-uk",
+      "custom_icon": "piper-tts-voices.png",
+      "custom_name": {
+        "en": "Ukrainian voice (uk_UA-mykyta-high)",
+        "es": "Voz ucraniana (uk_UA-mykyta-high)",
+        "ca@valencia": "Veu ucraïnesa (uk_UA-mykyta-high)"
       }
     }
   ],

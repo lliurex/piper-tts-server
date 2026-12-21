@@ -18,7 +18,9 @@ declare -A SAMPLE=(
   [en]="Hello, this sentence is written in English and tests the English voice of the Piper server."
   [fr]="Bonjour, cette phrase est écrite en français et teste la voix française du serveur Piper."
   [it]="Ciao, questa frase è scritta in italiano e prova la voce italiana del server Piper."
+  [ro]="Bună ziua, această propoziție este scrisă în română și testează vocea românească a serverului Piper."
   [ru]="Привет, это предложение написано на русском языке и проверяет русский голос сервера Piper."
+  [uk]="Привіт, це речення написане українською мовою і перевіряє український голос сервера Piper."
   [ar]="مرحبًا، هذه الجملة مكتوبة باللغة العربية وتختبر الصوت العربي لخادم Piper."
 )
 normalize() {
