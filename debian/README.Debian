@@ -24,8 +24,9 @@ output; the package only installs the client tools.
 Voices
 ------
 Voices are installed in /usr/share/piper-voices by the independent packages
-piper-tts-voices-{ar,ca,de,en,es,fr,it,ru} (piper-tts-voices repository, one
-branch per language, versioned independently). This package recommends them:
+piper-tts-voices-{ar,ca,de,en,es,fr,it,ro,ru,uk} (piper-tts-voices repository,
+jammy/<idioma> and noble/<idioma> branches, versioned independently). This
+package recommends them:
 
     sudo apt install piper-tts-server                        # all
     sudo apt install --no-install-recommends piper-tts-server  # none
@@ -74,10 +75,11 @@ it to the server (voice parameter) with precedence over the language:
     spd-say -L                    # list available voices
 
 Names: kareem (ar), pau/upc_pau (ca), thorsten (de), lessac (en),
-sharvard (es), siwis (fr), paola (it), denis (ru). If the requested voice
-does not exist, the language is used; if that does not match either, the
-client falls back to espeak-ng (with a warning on stderr). Applications
-that set SET_SYNTHESIS_VOICE (Firefox, etc.) work the same way. Direct
+sharvard (es), siwis (fr), paola (it), mihai (ro), denis (ru), mykyta (uk).
+If the requested voice does not exist, the language is used; if that does not
+match either, the client falls back to espeak-ng (with a warning on stderr).
+Applications that set SET_SYNTHESIS_VOICE (Firefox, etc.) work the same way.
+Direct
 equivalent:
 
     piper-tts-client --voice lessac --lang en
