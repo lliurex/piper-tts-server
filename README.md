@@ -210,8 +210,9 @@ chosen (`high` > `medium` > `low` > `x_low`).
 The `voice` parameter accepts the model name (`upc_pau`, `thorsten`, ...) or a
 unique suffix alias (`pau` -> `upc_pau`), case-insensitively. The names
 published by `spd-say -L` are those from `AddVoice` in `piper_sd.conf`
-(kareem, pau, thorsten, lessac, sharvard, siwis, paola, denis) and match the
-installed models. `GET /voices` exposes the `name` and `id` of each voice.
+(kareem, pau, thorsten, lessac, sharvard, siwis, paola, mihai, denis,
+mykyta) and match the installed models. `GET /voices` exposes the `name` and
+`id` of each voice.
 
 Use `piper-tts-client --list` for the full table. The `CARGADA` column is the
 current server LRU cache (`/voices` field `loaded`), not a static property of
