@@ -1,3 +1,10 @@
+piper-tts-server (1.0.8) noble; urgency=medium
+
+  * Add support for the Romanian (ro_RO-mihai-medium) and Ukrainian
+    (uk_UA-mykyta-high) voice packages.
+
+ -- M.Angel Juan <m.angel.juan@gmail.com>  Mon, 21 Dec 2026 14:13:33 +0100
+
 piper-tts-server (1.0.7) noble; urgency=medium
 
   * Ship static translations and translate the zero-center voice removal
