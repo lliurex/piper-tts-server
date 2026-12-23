@@ -48,7 +48,7 @@ Section: x11
 Multi-Arch: foreign
 Depends: ${misc:Depends},
          zero-center,
-         epi-gtk,
+         epi-gtk (>= 0.25.40),
          kdialog,
          gettext-base
 Description: Piper TTS server installer for zero-center
