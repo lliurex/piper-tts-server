@@ -1,3 +1,9 @@
+piper-tts-server (1.0.9) jammy; urgency=medium
+
+  * Require epi-gtk 0.15.19 or newer in zero-lliurex-piper-tts-server.
+
+ -- M.Angel Juan <m.angel.juan@gmail.com>  Wed, 23 Dec 2026 09:18:20 +0100
+
 piper-tts-server (1.0.8) jammy; urgency=medium
 
   * Add support for the Romanian (ro_RO-mihai-medium) and Ukrainian
